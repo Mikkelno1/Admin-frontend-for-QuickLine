@@ -35,6 +35,12 @@
                     </TextBlock>
                 </StackPanel>
             </StackPanel>
+            <TextBlock
+                Text="QuickLine"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                FontSize="20"
+                FontWeight="Bold"></TextBlock>
             <Image
                 Source="../Assets/1bebcdc1aaf582664f9507d51d3e72de.jpeg"
                 HorizontalAlignment="Right"
