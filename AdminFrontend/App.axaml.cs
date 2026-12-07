@@ -44,14 +44,14 @@ public partial class App : Application
 
     private static IServiceProvider ConfigureServices()
     {
-        var servies = new ServiceCollection();
+        var services = new ServiceCollection();
 
-        servies.AddSingleton<INavigationService, NavigationService>();
-        servies.AddSingleton<AdminViewModel>();
-        servies.AddSingleton<MainViewModel>();
+        services.AddSingleton<INavigationService, NavigationService>();
+        services.AddSingleton<AdminViewModel>();
+        services.AddSingleton<MainViewModel>();
         
-        servies.AddTransient<AdminLoginViewModel>();
+        services.AddTransient<AdminLoginViewModel>();
 
-        return servies.BuildServiceProvider();
+        return services.BuildServiceProvider();
     }
 }
